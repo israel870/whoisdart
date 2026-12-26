@@ -20,7 +20,7 @@ console.log(`Database is connected`);
     
 })
 
-
+app.use("/whoisdart", router)
 
 
 

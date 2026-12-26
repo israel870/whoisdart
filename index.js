@@ -1,10 +1,13 @@
 const express = require('express');
 const { default: mongoose } = require('mongoose');
 const app = express();
+const cors = require('cors')
 
 require('dotenv').config();
 const port = process.env.PORT;
-const uri = process.env.MONGODB_URI
+const uri = process.env.MONGODB_URI;
+
+app.use(cors())
 
 mongoose.connect(uri)
 .then(()=>{

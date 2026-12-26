@@ -8,4 +8,5 @@ gender:{type:String, required:true},
 });
 
 const participantModel = mongoose.model('participant',participantSchema);
+
 module.exports = participantModel;

@@ -11,7 +11,7 @@ const postParticipant = async (req, res)=>{
     } catch (error) {
         console.log(error);
 
-        res.status().json({message:"failed", error:error.message || error})
+        res.status(400).json({message:"failed", error:error.message || error})
         
     }
 };
